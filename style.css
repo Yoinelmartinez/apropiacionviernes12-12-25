@@ -1,0 +1,140 @@
+
+body{
+    background-image: url("./recursos/HGW-PRODUCTOS.png");
+    background-size: cover;   
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+.logo {
+    display: block;
+    margin: 0 auto;
+    width: 150px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.logo:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 
+        0 0 25px #24f708,
+        0 0 40px rgba(5, 158, 38, 0.945),
+        0 0 80px rgba(3, 241, 110, 0.993);
+}
+
+
+.titulo-hacker {
+    font-size: 70px;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 4px;
+
+    color: #00ff4c;
+
+    -webkit-text-stroke: 2px rgb(0, 0, 0);
+
+    text-shadow:
+        0 0 10px #00ff4c,
+        0 0 20px #00ff4c,
+        0 0 40px #00ff4c;
+
+    animation: pulseNeon 2s infinite ease-in-out;
+}
+
+
+@keyframes pulseNeon {
+    0%, 100% { text-shadow: 0 0 20px #00ff4c; }
+    50% { text-shadow: 0 0 40px #00ff4c; }
+}
+
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 10px 15px;
+}
+
+
+nav ul li a::before {
+    content: "• ";
+    color: transparent;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover::before {
+    color: #0f050f;
+}
+
+
+nav ul li:first-child a {
+    color: rgb(1, 1, 5);
+}
+
+
+nav ul li a {
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+    padding: 10px 10px;
+    border-radius: 50px;
+
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background: rgba(18, 231, 11, 0.884);
+    transform: scale(1.1);
+}
+
+
+
+.intro {
+    text-align: center;
+    margin-top: 30px;
+    position: relative;
+}
+
+
+.intro::after {
+    content: "";
+    display: block;
+    margin: 10px auto;
+    width: 100px;
+    height: 4px;
+    background: #e218d1;
+    box-shadow: 0 0 10px #17af09;
+}
+
+.card {
+    width: 300px;
+    padding: 15px;
+    margin: 20px auto;
+    border: 2px solid #03ddb9;
+    border-radius: 15px;
+    transition: 0.3s;
+    background-color: #03ddb9;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 0 20px #00ff00;
+}
+
+.servicios-section article:nth-child(2) {
+    background: rgba(3, 248, 44, 0.979);
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+}
+
+
+
+
